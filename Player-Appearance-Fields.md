@@ -13,6 +13,8 @@ caught by the per-field `try/catch` in the text-apply loop — you get a clear
 `Error setting attribute 'X' to 'Y'` message, that one field is left unchanged, and
 every other field/player in the same paste keeps applying normally.
 
+In the GUI appearance fields will show only if they are listed in the text editor
+
 ## Cosmetic enum fields
 
 | Field | Valid values | Count |
